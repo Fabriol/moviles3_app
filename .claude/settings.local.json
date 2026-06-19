@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub *)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\ItsqmetEstudiantes\\\\Desktop\\\\moviles3\\\\prueba_01\\\\prueba_01\\\\assets\\\\images\")",
+      "Bash(curl -s \"https://jritsqmet.github.io/web-api/ciudades2.json\")"
+    ]
+  }
+}
