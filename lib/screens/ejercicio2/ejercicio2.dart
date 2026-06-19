@@ -67,6 +67,7 @@ class _Ejercicio2State extends State<Ejercicio2> {
     );
   }
 
+  //override
   @override
   Widget build(BuildContext context) {
     return Stack(
